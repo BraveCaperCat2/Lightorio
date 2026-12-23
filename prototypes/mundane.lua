@@ -148,7 +148,7 @@ GlassRecipe.ingredients = {
 GlassRecipe.results = {
     {amount = 1, name = "li_glass", type = "item"}
 }
-GlassRecipe.category = "smelting"
+GlassRecipe.categories = {"smelting"}
 GlassRecipe.energy_required = 7
 GlassRecipe.enabled = false
 data:extend{GlassRecipe}
@@ -177,7 +177,7 @@ HotGlassRecipe.ingredients = {
 HotGlassRecipe.results = {
     {amount = 8, name = "li_hot-glass", type = "item"}
 }
-HotGlassRecipe.category = "smelting"
+HotGlassRecipe.categories = {"smelting"}
 HotGlassRecipe.energy_required = 10
 HotGlassRecipe.enabled = false
 data:extend{HotGlassRecipe}
@@ -217,7 +217,7 @@ LowGradeChromomixtureRecipe.ingredients = {
 LowGradeChromomixtureRecipe.results = {
     {amount = 12, name = "li_chromomixture-1", type = "item"}
 }
-LowGradeChromomixtureRecipe.category = "basic-crafting-with-fluid"
+LowGradeChromomixtureRecipe.categories = {"basic-crafting-with-fluid"}
 LowGradeChromomixtureRecipe.energy_required = 30
 LowGradeChromomixtureRecipe.enabled = false
 data:extend{LowGradeChromomixtureRecipe}
@@ -247,7 +247,7 @@ GlassBottleRecipe.ingredients = {
 GlassBottleRecipe.results = {
     {amount = 1, name = "li_glass-bottle", type = "item"}
 }
-GlassBottleRecipe.category = "basic-crafting-with-fluid"
+GlassBottleRecipe.categories = {"basic-crafting-with-fluid"}
 GlassBottleRecipe.energy_required = 24
 GlassBottleRecipe.enabled = false
 data:extend{GlassBottleRecipe}
@@ -359,7 +359,7 @@ MundaneExposedChromomixtureRecipe.ingredients = {
 MundaneExposedChromomixtureRecipe.results = {
     {amount = 15, name = "li_exposed-chromomixture-1", type = "item"}
 }
-MundaneExposedChromomixtureRecipe.category = "light-exposure"
+MundaneExposedChromomixtureRecipe.categories = {"light-exposure"}
 MundaneExposedChromomixtureRecipe.required_light = {light_type = "none", amount = 0, specific_direction = false}
 MundaneExposedChromomixtureRecipe.energy_required = 240
 MundaneExposedChromomixtureRecipe.enabled = false
@@ -384,7 +384,7 @@ data.raw["recipe"]["automation-science-pack"].ingredients = {
 data.raw["recipe"]["automation-science-pack"].results = {
     {amount = 2, name = "automation-science-pack", type = "item"}
 }
-data.raw["recipe"]["automation-science-pack"].category = "basic-crafting-with-fluid"
+data.raw["recipe"]["automation-science-pack"].categories = {"basic-crafting-with-fluid"}
 
 data.raw["technology"]["automation-science-pack"].research_trigger = {type = "craft-item", item = "li_chromomixture-1", amount = 1}
 data.raw["technology"]["automation-science-pack"].effects = {

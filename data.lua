@@ -4,7 +4,7 @@ require("prototypes.mundane")
 
 -- Mundane science pack (gray)
 update_pack(
-    data.raw["tool"]["automation-science-pack"],
+    data.raw["item"]["automation-science-pack"],
     {
         name = "li_mundane-science-pack",
         colour = {r = 0.588, g = 0.588, b = 0.588, a = 1.000},
@@ -16,7 +16,7 @@ require("prototypes.solar")
 
 -- Solar science pack (yellow)
 update_pack(
-    data.raw["tool"]["logistic-science-pack"],
+    data.raw["item"]["logistic-science-pack"],
     {
         name = "li_solar-science-pack",
         colour = {r = 0.972, g = 0.941, b = 0.360, a = 1.000},
@@ -76,7 +76,7 @@ data:extend{SolarBoiling}
 
 -- Filtration science pack (orange)
 update_pack(
-    data.raw["tool"]["military-science-pack"],
+    data.raw["item"]["military-science-pack"],
     {
         name = "li_filtration-science-pack",
         colour = {r = 0.986, g = 0.547, b = 0.124, a = 1.000},
@@ -86,7 +86,7 @@ update_pack(
 
 -- Artificial science pack (green)
 update_pack(
-    data.raw["tool"]["chemical-science-pack"],
+    data.raw["item"]["chemical-science-pack"],
     {
         name = "li_artificial-science-pack",
         colour = {r = 0.333, g = 0.956, b = 0.388, a = 1.000},
@@ -96,7 +96,7 @@ update_pack(
 
 -- High-Frequency science pack (dark purple)
 update_pack(
-    data.raw["tool"]["production-science-pack"],
+    data.raw["item"]["production-science-pack"],
     {
         name = "li_high-freq-science-pack",
         colour = {r = 0.298, g = 0.143, b = 0.430, a = 1.000},
@@ -106,7 +106,7 @@ update_pack(
 
 -- Low-Frequency science pack (dark red)
 update_pack(
-    data.raw["tool"]["utility-science-pack"],
+    data.raw["item"]["utility-science-pack"],
     {
         name = "li_low-freq-science-pack",
         colour = {r = 0.455, g = 0.130, b = 0.096, a = 1.000},
@@ -116,7 +116,7 @@ update_pack(
 
 -- Spectral science pack (rainbow)
 update_pack(
-    data.raw["tool"]["space-science-pack"],
+    data.raw["item"]["space-science-pack"],
     {
         name = "li_spectral-science-pack",
         icon = {

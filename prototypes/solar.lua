@@ -87,7 +87,7 @@ CopperPurification.results = {
     {amount = 4, name = "li_copper-powder", type = "item"},
     {amount = 1, name = "li_silver-powder", type = "item"}
 }
-CopperPurification.category = "crafting-with-fluid"
+CopperPurification.categories = {"crafting-with-fluid"}
 CopperPurification.energy_required = 6
 CopperPurification.main_product = "li_copper-powder"
 CopperPurification.enabled = false
@@ -103,7 +103,7 @@ CopperSmelting.ingredients = {
 CopperSmelting.results = {
     {amount = 1, name = "copper-plate", type = "item"}
 }
-CopperSmelting.category = "smelting"
+CopperSmelting.categories = {"smelting"}
 CopperSmelting.energy_required = 3.2
 CopperSmelting.enabled = false
 data:extend{CopperSmelting}
@@ -130,7 +130,7 @@ SilverSmelting.ingredients = {
 SilverSmelting.results = {
     {amount = 1, name = "li_silver-plate", type = "item"}
 }
-SilverSmelting.category = "smelting"
+SilverSmelting.categories = {"smelting"}
 SilverSmelting.energy_required = 4.8
 SilverSmelting.enabled = false
 data:extend{SilverSmelting}
@@ -153,7 +153,7 @@ SilverSolutionRecipe.ingredients = {
 SilverSolutionRecipe.results = {
     {amount = 65, name = "li_silver-solution", type = "fluid"}
 }
-SilverSolutionRecipe.category = "crafting-with-fluid"
+SilverSolutionRecipe.categories = {"crafting-with-fluid"}
 SilverSolutionRecipe.energy_required = 12.2
 SilverSolutionRecipe.enabled = false
 data:extend{SilverSolutionRecipe}
@@ -251,7 +251,7 @@ IronPurification.results = {
     {amount = 4, name = "li_iron-powder", type = "item"},
     {amount = 1, name = "li_nickel-powder", type = "item"}
 }
-IronPurification.category = "crafting-with-fluid"
+IronPurification.categories = {"crafting-with-fluid"}
 IronPurification.energy_required = 6
 IronPurification.main_product = "li_iron-powder"
 IronPurification.enabled = false
@@ -267,7 +267,7 @@ IronSmelting.ingredients = {
 IronSmelting.results = {
     {amount = 1, name = "iron-plate", type = "item"}
 }
-IronSmelting.category = "smelting"
+IronSmelting.categories = {"smelting"}
 IronSmelting.energy_required = 3.2
 IronSmelting.enabled = false
 data:extend{IronSmelting}
@@ -294,7 +294,7 @@ NickelSmelting.ingredients = {
 NickelSmelting.results = {
     {amount = 1, name = "li_nickel-plate", type = "item"}
 }
-NickelSmelting.category = "smelting"
+NickelSmelting.categories = {"smelting"}
 NickelSmelting.energy_required = 4.8
 NickelSmelting.enabled = false
 data:extend{NickelSmelting}
@@ -370,7 +370,7 @@ MirrorRecipe.ingredients = {
 MirrorRecipe.results = {
     {amount = 1, name = "li_mirror", type = "item"}
 }
-MirrorRecipe.category = "crafting-with-fluid"
+MirrorRecipe.categories = {"crafting-with-fluid"}
 MirrorRecipe.energy_required = 20
 MirrorRecipe.enabled = false
 data:extend{MirrorRecipe}
@@ -388,7 +388,7 @@ ReflectingRecipe.ingredients = {}
 ReflectingRecipe.results = {
     {type = "light", name = "any"}
 }
-ReflectingRecipe.category = "reflection"
+ReflectingRecipe.categories = {"reflection"}
 ReflectingRecipe.required_light = {light_type = "any", amount = 1, specific_direction = defines.direction.west}
 ReflectingRecipe.icon = image("__core__/graphics/empty.png")
 ReflectingRecipe.energy_required = 0.01 
@@ -413,6 +413,7 @@ LargeMirror.fluid_boxes_off_when_no_fluid_recipe = false
 LargeMirror.next_upgrade = nil
 LargeMirror.fast_replaceable_group = nil
 LargeMirror.forced_symmetry = "horizontal"
+LargeMirror.use_mirroring = true
 data:extend{LargeMirror}
 
 local LargeMirrorItem = table.deepcopy(data.raw["item"]["assembling-machine-2"])
@@ -498,7 +499,7 @@ SolarCollectionRecipe.ingredients = {}
 SolarCollectionRecipe.results = {
     {type = "light", name = "solar"}
 }
-SolarCollectionRecipe.category = "solar-collection"
+SolarCollectionRecipe.categories = {"solar-collection"}
 SolarCollectionRecipe.icon = image("__core__/graphics/empty.png")
 SolarCollectionRecipe.energy_required = 0.01
 SolarCollectionRecipe.hidden = true
@@ -569,7 +570,7 @@ IndustrialGradeChromomixtureBaseRecipe.ingredients = {
 IndustrialGradeChromomixtureBaseRecipe.results = {
     {amount = 18, name = "li_chromomixture-2-base", type = "item"}
 }
-IndustrialGradeChromomixtureBaseRecipe.category = "crafting-with-fluid"
+IndustrialGradeChromomixtureBaseRecipe.categories = {"crafting-with-fluid"}
 IndustrialGradeChromomixtureBaseRecipe.energy_required = 30
 IndustrialGradeChromomixtureBaseRecipe.enabled = false
 data:extend{IndustrialGradeChromomixtureBaseRecipe}
@@ -603,7 +604,7 @@ IndustrialGradeChromomixtureRecipe.ingredients = {
 IndustrialGradeChromomixtureRecipe.results = {
     {amount = 11, name = "li_chromomixture-2", type = "item"}
 }
-IndustrialGradeChromomixtureRecipe.category = "crafting-with-fluid"
+IndustrialGradeChromomixtureRecipe.categories = {"crafting-with-fluid"}
 IndustrialGradeChromomixtureRecipe.energy_required = 32
 IndustrialGradeChromomixtureRecipe.enabled = false
 data:extend{IndustrialGradeChromomixtureRecipe}
@@ -625,7 +626,7 @@ MundaneExposedChromomixtureRecipe2.ingredients = {
 MundaneExposedChromomixtureRecipe2.results = {
     {amount = 15, name = "li_exposed-chromomixture-1", type = "item"}
 }
-MundaneExposedChromomixtureRecipe2.category = "light-exposure"
+MundaneExposedChromomixtureRecipe2.categories = {"light-exposure"}
 MundaneExposedChromomixtureRecipe2.required_light = {light_type = "none", amount = 0, specific_direction = false}
 MundaneExposedChromomixtureRecipe2.energy_required = 200
 MundaneExposedChromomixtureRecipe2.subgroup = "li_chromomixture-2"
@@ -683,7 +684,7 @@ SolarExposedChromomixtureRecipe.ingredients = {
 SolarExposedChromomixtureRecipe.results = {
     {amount = 13, name = "li_exposed-chromomixture-2", type = "item"}
 }
-SolarExposedChromomixtureRecipe.category = "light-exposure"
+SolarExposedChromomixtureRecipe.categories = {"light-exposure"}
 SolarExposedChromomixtureRecipe.required_light = {light_type = "solar", amount = 1, specific_direction = false}
 SolarExposedChromomixtureRecipe.energy_required = 140
 SolarExposedChromomixtureRecipe.enabled = false
@@ -711,7 +712,7 @@ data.raw["recipe"]["logistic-science-pack"].ingredients = {
 data.raw["recipe"]["logistic-science-pack"].results = {
     {amount = 2, name = "logistic-science-pack", type = "item"}
 }
-data.raw["recipe"]["logistic-science-pack"].category = "crafting-with-fluid"
+data.raw["recipe"]["logistic-science-pack"].categories = {"crafting-with-fluid"}
 
 data.raw["technology"]["logistic-science-pack"].effects = {
     {type = "unlock-recipe", recipe = "li_exposed-chromomixture-2"},

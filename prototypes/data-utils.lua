@@ -14,7 +14,7 @@ function image(path)
 end
 
 -- Renames a science pack externally, sets a new icon and changes the order.
----@param old_pack data.ToolPrototype
+---@param old_pack data.ItemPrototype
 ---@param new_info {name: string, order: string, icon: data.IconData?, colour: data.Color?}
 ---@return nil
 function update_pack(old_pack, new_info)
