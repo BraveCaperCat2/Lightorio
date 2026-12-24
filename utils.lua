@@ -20,7 +20,7 @@ function compare(object, other_object)
         end
     end
     for ok,ov in pairs(other_object) do
-        if not other_object[ok] then
+        if not object[ok] then
             return false
         end
         if compare(ov, object[ok]) == false then
